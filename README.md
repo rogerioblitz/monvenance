@@ -1,6 +1,6 @@
 # Monvenance – website
 
-Source of [rogerioblitz.com/monvenance](https://rogerioblitz.com/monvenance/), served by GitHub Pages from this branch.
+Source of [rogerioblitz.github.io/monvenance](https://rogerioblitz.github.io/monvenance/), served by GitHub Pages from this branch.
 
 The product documentation is on the [`main` branch](https://github.com/rogerioblitz/monvenance). This branch contains only the static website: HTML, one stylesheet, images and self-hosted fonts. No software, no scripts, no tracking.
 
