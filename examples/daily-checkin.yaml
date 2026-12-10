@@ -1,0 +1,75 @@
+# Demo instrument written for Monvenance. It is NOT a validated clinical
+# questionnaire; it only shows the spec format. Real instruments go to forms/.
+instrument:
+  id: daily-checkin
+  title: Daily Check-in (demo)
+  version: 1.0.0
+  language: en
+  description: Short self-report on sleep, energy and mood over the last 24 hours.
+  publisher: Monvenance examples
+  copyright: CC0 1.0 - demo content written for this project
+
+codelists:
+  agreement4:
+    type: integer
+    options:
+      - {code: 0, label: Not at all}
+      - {code: 1, label: A little}
+      - {code: 2, label: Quite a bit}
+      - {code: 3, label: Very much}
+  yesno:
+    type: string
+    options:
+      - {code: Y, label: "Yes"}
+      - {code: N, label: "No"}
+
+groups:
+  - id: sleep
+    title: Sleep
+    items:
+      - id: sleep_hours
+        text: How many hours did you sleep last night?
+        type: float
+        unit: h
+        min: 0
+        max: 24
+        required: true
+      - id: sleep_rested
+        text: I woke up feeling rested.
+        codelist: agreement4
+        required: true
+  - id: mood
+    title: Energy and mood
+    items:
+      - id: energy
+        text: I had enough energy for my day.
+        codelist: agreement4
+        required: true
+      - id: low_mood
+        text: I felt low or down.
+        codelist: agreement4
+        required: true
+      - id: tense
+        text: I felt tense or on edge.
+        codelist: agreement4
+        required: true
+      - id: talked
+        text: Did you talk to someone about how you feel?
+        type: string
+        codelist: yesno
+        enable_when: {item: low_mood, op: ">=", value: 2}
+      - id: note
+        text: Anything else you want to note?
+        type: text
+
+scores:
+  - id: strain
+    title: Daily strain score (0-12)
+    method: sum
+    items: [sleep_rested, energy, low_mood, tense]
+    reverse: {items: [sleep_rested, energy], max: 3}
+    min_answered: 3
+    bands:
+      - {min: 0, max: 3, label: low}
+      - {min: 4, max: 7, label: moderate}
+      - {min: 8, max: 12, label: high}

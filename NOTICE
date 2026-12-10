@@ -1,0 +1,16 @@
+Monvenance
+Copyright 2026 Rogério Blitz. All rights reserved.
+
+The Monvenance software is proprietary (see LICENSE-SOFTWARE, distributed
+only with licensed copies). The documentation in this repository is licensed
+under CC BY-NC-ND 4.0 (see LICENSE).
+
+Third-party components used by the software remain under their own
+licences: PyYAML (MIT), lxml (BSD-3-Clause, optional), Pyodide (MPL-2.0,
+loaded at run time by the web editor), CodeMirror 5 (MIT, loaded at run
+time), and the fonts Newsreader, Geist and Geist Mono (SIL Open Font
+License 1.1, shipped in web/assets/fonts/ with their licence texts).
+
+CDISC ODM, HL7 FHIR, REDCap, LOINC and SNOMED CT are trademarks of their
+respective owners. This project ships no terminology content and no
+copyrighted questionnaire.

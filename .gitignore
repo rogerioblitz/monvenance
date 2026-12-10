@@ -1,0 +1,29 @@
+# ── Proprietary software: finished, but never public ─────────────────────
+# Only the documentation (README, docs/, examples/) is published.
+src/
+tests/
+web/
+site/
+pyproject.toml
+LICENSE-SOFTWARE
+.github/
+internal/
+
+# ── Instruments: kept locally, released one by one after a licence check ──
+# Add a released form explicitly, e.g.:  !forms/phq-9.yaml
+forms/*
+!forms/README.md
+
+# ── Build and tool output ─────────────────────────────────────────────────
+build/
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.DS_Store
+.idea/
+.vscode/
+
+# ── Local worktree of the website branch (gh-pages) ──────────────────────
+.worktrees/

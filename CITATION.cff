@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you refer to Monvenance, please cite it using the metadata below."
+title: "Monvenance – standardised, versioned clinical forms from one spec"
+type: software
+abstract: >-
+  Documentation of Monvenance, which builds CDISC ODM 1.3.2, FHIR R4
+  Questionnaire (SDC) and REDCap data dictionaries from a single instrument
+  spec, with deterministic, version-stable OIDs, declarative scoring and
+  change logs between versions. The software itself is proprietary.
+authors:
+  - family-names: Blitz
+    given-names: Rogério
+    orcid: "https://orcid.org/0000-0002-4505-4593"
+license: CC-BY-NC-ND-4.0
+version: 0.1.0
+repository-code: "https://github.com/rogerioblitz/monvenance"
+url: "https://rogerioblitz.com/monvenance/"
+keywords:
+  - cdisc-odm
+  - fhir
+  - questionnaire
+  - redcap
+  - oid
+  - clinical-forms
