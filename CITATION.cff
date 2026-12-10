@@ -14,7 +14,7 @@ authors:
 license: CC-BY-NC-ND-4.0
 version: 0.1.0
 repository-code: "https://github.com/rogerioblitz/monvenance"
-url: "https://rogerioblitz.com/monvenance/"
+url: "https://rogerioblitz.github.io/monvenance/"
 keywords:
   - cdisc-odm
   - fhir

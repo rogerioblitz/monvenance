@@ -131,7 +131,7 @@ The Monvenance software is available under a commercial licence, for pilots and 
 | Versioning | stable identifiers and documented changes, so that data from different versions can be pooled |
 | Migration | importing existing ODM forms and moving them to a maintained single source |
 
-**Website:** [rogerioblitz.com/monvenance](https://rogerioblitz.com/monvenance/) · **Contact:** [rogerioblitz.com](https://rogerioblitz.com/#contact)
+**Website:** [rogerioblitz.github.io/monvenance](https://rogerioblitz.github.io/monvenance/) · **Contact:** [rogerioblitz.com](https://rogerioblitz.com/#contact)
 
 ## Notes
 
